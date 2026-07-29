@@ -1,0 +1,20 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Model checkpoints & training outputs
+results/
+model/*
+!model/README.md
+
+# Large dataset files
+dataset/*.csv
+
+# HuggingFace & PyTorch caches
+.cache/
+checkpoint-*/
