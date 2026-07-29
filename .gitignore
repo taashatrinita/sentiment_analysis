@@ -10,7 +10,6 @@ env/
 # Model checkpoints & training outputs
 results/
 model/*
-!model/README.md
 
 # Large dataset files
 dataset/*.csv
@@ -18,3 +17,9 @@ dataset/*.csv
 # HuggingFace & PyTorch caches
 .cache/
 checkpoint-*/
+
+# Ignore all other markdown/README files except root README.md
+*.md
+!README.md
+**/*.md
+!README.md
